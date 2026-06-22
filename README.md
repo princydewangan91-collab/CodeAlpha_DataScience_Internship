@@ -41,6 +41,32 @@ To build a machine learning model that accurately predicts the species of an Iri
 
 * Random Forest Classifier
 
+# task-2
+# Unemployment Analysis with Python
+
+This project is part of my Data Science Internship. It focuses on analyzing unemployment trends in India using Python and data visualization techniques. The analysis explores the impact of COVID-19 on unemployment rates, identifies regional and seasonal patterns, and provides insights that can support economic and social policy decisions.
+
+# Features
+* Data cleaning and preprocessing
+* Exploratory Data Analysis (EDA)
+* Visualization of unemployment trends
+* Regional unemployment analysis
+* Monthly and yearly trend analysis
+* Impact of COVID-19 on unemployment
+* Heatmap and statistical insights
+* Technologies Used
+# Python
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+# Key Insights
+* Unemployment rates vary across different regions.
+* COVID-19 significantly affected employment levels.
+* Seasonal fluctuations are observed throughout the year.
+* Some states consistently experience higher unemployment rates.
+* Data-driven insights can help formulate effective economic policies.
+
 ## 🚀 Author
 
 **Princy Dewangan**
