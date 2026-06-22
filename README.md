@@ -67,10 +67,26 @@ This project is part of my Data Science Internship. It focuses on analyzing unem
 * Some states consistently experience higher unemployment rates.
 * Data-driven insights can help formulate effective economic policies.
 
-## 🚀 Author
+# task-3
+# Car Price Prediction using Machine Learning
 
-**Princy Dewangan**
+This project aims to predict the selling price of cars based on various features such as car age, fuel type, transmission type, kilometers driven, and ownership details. The workflow includes data preprocessing, feature engineering, model training, evaluation, and visualization.
 
-### Internship
-
-**CodeAlpha Data Science Internship**
+# Features
+* Data Cleaning and Preprocessing
+* Feature Engineering
+* Label Encoding
+* Correlation Analysis
+* Random Forest Regression Model
+* Model Evaluation using MAE, RMSE, and R² Score
+* Feature Importance Analysis
+* Actual vs Predicted Price Visualization
+# Technologies Used
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* Scikit-learn
+* Machine Learning Algorithm
+* Random Forest Regressor
